@@ -8,7 +8,7 @@ KAIST PMBA **BIZ.69911(LA) 「MAS 구현 - 학생 결과보고」** 제출물입
 | 팀 | PMBA 강경구 · PMBA 송영재 · IMMS 정재호 |
 | 시스템 | G2 Orchestra — 메인 오케스트레이터(Beta) + 실행 워커 4종(Alpha·Charlie·Delta·Echo) |
 | 제출일 | 2026-12-13 |
-| 시연 영상 | [`G2_Orchestra_MAS_Demo.mp4`](G2_Orchestra_MAS_Demo.mp4) (38초 · 1920×1080 · 디스코드 협업 공간에서 서류를 주고받는 5개 에이전트 캐릭터, 공식 UI 아트 그대로) |
+| 시연 영상 | [`G2_Orchestra_MAS_Demo.mp4`](G2_Orchestra_MAS_Demo.mp4) (36초 · 1920×1080 · 사무실에서 지시를 나누고 서류를 주고받으며 장애를 함께 복구하는 5개 에이전트 캐릭터 3D 애니메이션, 공식 UI 아트 기반) |
 | 구조도 | [`mas_architecture_v4.png`](mas_architecture_v4.png) |
 
 ## 1. 무엇을 고쳤나
